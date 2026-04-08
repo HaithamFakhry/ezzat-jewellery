@@ -5,22 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>لوحة الإدارة | مجوهرات السيد عزت</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&family=Cormorant+Garamond:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap');
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--teal:#21605e;--gold:#a88b5d;--gold-l:#c4a97a;--dark:#0e1817;--dark2:#13201f;--text:#f0ede8;--text2:#9db5b3;--red:#ef5350;--green:#4caf50}
-body{font-family:'Tajawal',sans-serif;background:var(--dark);color:var(--text);direction:rtl;min-height:100vh}
+body{font-family:'IBM Plex Sans Arabic',sans-serif;background:var(--dark);color:var(--text);direction:rtl;min-height:100vh}
 /* LOGIN */
 #loginScreen{position:fixed;inset:0;background:var(--dark);z-index:100;display:flex;align-items:center;justify-content:center}
 .login-card{border:1px solid rgba(168,139,93,.25);padding:48px 40px;text-align:center;width:360px;background:var(--dark2)}
 .login-logo{margin-bottom:28px}
 .login-logo img{height:70px}
-.login-title{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--gold);margin-bottom:4px}
+.login-title{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:24px;color:var(--gold);margin-bottom:4px}
 .login-sub{font-size:12px;color:var(--text2);margin-bottom:28px;letter-spacing:2px}
 .form-group{margin-bottom:16px;text-align:right}
 .form-group label{font-size:12px;color:var(--text2);letter-spacing:1px;display:block;margin-bottom:6px}
-.form-group input{width:100%;padding:11px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(168,139,93,.25);color:var(--text);font-family:'Tajawal',sans-serif;font-size:14px;outline:none;transition:border-color .3s}
+.form-group input{width:100%;padding:11px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(168,139,93,.25);color:var(--text);font-family:'IBM Plex Sans Arabic',sans-serif;font-size:14px;outline:none;transition:border-color .3s}
 .form-group input:focus{border-color:var(--gold)}
-.login-btn{width:100%;padding:12px;background:var(--teal);color:#fff;border:none;font-family:'Tajawal',sans-serif;font-size:14px;letter-spacing:2px;cursor:pointer;transition:background .3s;margin-top:8px}
+.login-btn{width:100%;padding:12px;background:var(--teal);color:#fff;border:none;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:14px;letter-spacing:2px;cursor:pointer;transition:background .3s;margin-top:8px}
 .login-btn:hover{background:#2d7e7b}
 .login-err{color:var(--red);font-size:12px;margin-top:8px;display:none}
 /* ADMIN LAYOUT */
@@ -28,15 +29,15 @@ body{font-family:'Tajawal',sans-serif;background:var(--dark);color:var(--text);d
 .admin-sidebar{width:240px;background:var(--dark2);border-left:1px solid rgba(168,139,93,.18);height:100vh;position:fixed;top:0;right:0;padding:24px 0;display:flex;flex-direction:column}
 .admin-logo{padding:0 20px 24px;border-bottom:1px solid rgba(168,139,93,.15);margin-bottom:16px;display:flex;align-items:center;gap:10px}
 .admin-logo img{height:40px}
-.admin-logo-txt{font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--gold);letter-spacing:1px}
+.admin-logo-txt{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;color:var(--gold);letter-spacing:1px}
 .admin-logo-sub{font-size:9px;color:var(--text2);letter-spacing:2px;display:block}
 .admin-nav a{display:flex;align-items:center;gap:10px;padding:11px 20px;color:var(--text2);text-decoration:none;font-size:13px;transition:all .3s;border-right:2px solid transparent}
 .admin-nav a:hover,.admin-nav a.active{color:var(--gold);background:rgba(168,139,93,.06);border-right-color:var(--gold)}
 .admin-nav a svg{flex-shrink:0}
 .admin-main{margin-right:240px;padding:28px;min-height:100vh}
 .admin-topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;padding-bottom:16px;border-bottom:1px solid rgba(168,139,93,.18)}
-.admin-topbar h1{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold)}
-.logout-btn{padding:8px 18px;background:transparent;border:1px solid rgba(239,83,80,.4);color:var(--red);font-family:'Tajawal',sans-serif;font-size:12px;cursor:pointer;transition:all .3s}
+.admin-topbar h1{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:26px;color:var(--gold)}
+.logout-btn{padding:8px 18px;background:transparent;border:1px solid rgba(239,83,80,.4);color:var(--red);font-family:'IBM Plex Sans Arabic',sans-serif;font-size:12px;cursor:pointer;transition:all .3s}
 .logout-btn:hover{background:rgba(239,83,80,.1)}
 /* PANELS */
 .panel{display:none}
@@ -45,27 +46,27 @@ body{font-family:'Tajawal',sans-serif;background:var(--dark);color:var(--text);d
 .stat-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:28px}
 .stat-card{border:1px solid rgba(168,139,93,.2);padding:22px;background:var(--dark2)}
 .stat-card-lbl{font-size:10px;letter-spacing:3px;color:var(--text2);text-transform:uppercase;margin-bottom:8px}
-.stat-card-val{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--gold)}
+.stat-card-val{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:32px;color:var(--gold)}
 .stat-card-sub{font-size:11px;color:var(--text2);margin-top:4px}
 /* GOLD EDITOR */
 .gold-editor{border:1px solid rgba(168,139,93,.2);padding:24px;background:var(--dark2);margin-bottom:20px}
-.gold-editor h3{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--gold);margin-bottom:16px}
+.gold-editor h3{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:18px;color:var(--gold);margin-bottom:16px}
 .gold-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
 .ge-item{display:flex;flex-direction:column;gap:6px}
 .ge-item label{font-size:11px;color:var(--text2);letter-spacing:1px}
-.ge-item input{padding:10px 12px;background:rgba(255,255,255,.05);border:1px solid rgba(168,139,93,.2);color:var(--text);font-family:'Tajawal',sans-serif;font-size:15px;font-weight:700;outline:none;transition:border-color .3s}
+.ge-item input{padding:10px 12px;background:rgba(255,255,255,.05);border:1px solid rgba(168,139,93,.2);color:var(--text);font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px;font-weight:700;outline:none;transition:border-color .3s}
 .ge-item input:focus{border-color:var(--gold)}
-.save-btn{padding:10px 28px;background:var(--teal);color:#fff;border:none;font-family:'Tajawal',sans-serif;font-size:13px;letter-spacing:1px;cursor:pointer;margin-top:16px;transition:background .3s}
+.save-btn{padding:10px 28px;background:var(--teal);color:#fff;border:none;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:13px;letter-spacing:1px;cursor:pointer;margin-top:16px;transition:background .3s}
 .save-btn:hover{background:#2d7e7b}
 .save-btn.gold{background:var(--gold);color:#000}
 .save-btn.gold:hover{background:var(--gold-l)}
 .saved-msg{color:var(--green);font-size:12px;margin-top:8px;display:none}
 /* SOCIAL EDITOR */
 .soc-editor{border:1px solid rgba(168,139,93,.2);padding:24px;background:var(--dark2);margin-bottom:20px}
-.soc-editor h3{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--gold);margin-bottom:16px}
+.soc-editor h3{font-family:'IBM Plex Sans Arabic',sans-serif;font-size:18px;color:var(--gold);margin-bottom:16px}
 .se-item{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
 .se-item label{font-size:11px;color:var(--text2);letter-spacing:1px}
-.se-item input{padding:9px 12px;background:rgba(255,255,255,.05);border:1px solid rgba(168,139,93,.2);color:var(--text);font-family:'Tajawal',sans-serif;font-size:13px;outline:none;transition:border-color .3s;width:100%}
+.se-item input{padding:9px 12px;background:rgba(255,255,255,.05);border:1px solid rgba(168,139,93,.2);color:var(--text);font-family:'IBM Plex Sans Arabic',sans-serif;font-size:13px;outline:none;transition:border-color .3s;width:100%}
 .se-item input:focus{border-color:var(--gold)}
 /* INQUIRIES */
 .inq-list{display:flex;flex-direction:column;gap:12px}
@@ -74,7 +75,7 @@ body{font-family:'Tajawal',sans-serif;background:var(--dark);color:var(--text);d
 .inq-name{font-size:14px;font-weight:600;color:var(--text)}
 .inq-date{font-size:11px;color:var(--text2)}
 .inq-msg{font-size:13px;color:var(--text2);line-height:1.7;margin-bottom:10px}
-.inq-reply{padding:8px 18px;background:transparent;border:1px solid rgba(168,139,93,.3);color:var(--gold);font-family:'Tajawal',sans-serif;font-size:12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.inq-reply{padding:8px 18px;background:transparent;border:1px solid rgba(168,139,93,.3);color:var(--gold);font-family:'IBM Plex Sans Arabic',sans-serif;font-size:12px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .badge-new{background:var(--teal);color:#fff;font-size:9px;padding:2px 8px;letter-spacing:2px}
 
 /* ── DARK MODE FINE TUNING ── */
@@ -182,6 +183,45 @@ body{font-family:'Tajawal',sans-serif;background:var(--dark);color:var(--text);d
 /* Section page headers dark */
 [data-theme="dark"] div[style*="background:var(--bg2)"] { background: #1e5856!important; }
 
+
+/* IBM Plex Sans Arabic weights */
+.fw-light{font-weight:300}
+.fw-regular{font-weight:400}
+.fw-medium{font-weight:500}
+.fw-semibold{font-weight:600}
+.fw-bold{font-weight:700}
+/* Override Tajawal references */
+
+/* ══ FORCE IBM PLEX SANS ARABIC ON ALL TEXT ══ */
+*, *::before, *::after {
+  font-family: 'IBM Plex Sans Arabic', sans-serif !important;
+}
+.sh-title, .s-h1, .gc-k, .stat-n, .ldr-brand,
+.cc-name, .ni-name, .wc-title, .tc-q,
+.admin-logo-txt, .login-title, h1, h2, h3, h4 {
+  font-family: 'IBM Plex Sans Arabic', sans-serif !important;
+  font-weight: 700 !important;
+}
+.sh-title em, .s-h1 em {
+  font-family: 'IBM Plex Sans Arabic', sans-serif !important;
+  font-style: italic;
+  font-weight: 600 !important;
+  color: var(--gold);
+}
+.gc-k {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+}
+.stat-n {
+  font-size: 30px !important;
+  font-weight: 700 !important;
+}
+.ldr-brand {
+  font-weight: 600 !important;
+  letter-spacing: 4px;
+}
+
 </style>
 </head>
 <body>
@@ -232,6 +272,10 @@ body{font-family:'Tajawal',sans-serif;background:var(--dark);color:var(--text);d
         الاستفسارات
         <span style="margin-right:auto;background:var(--teal);color:#fff;font-size:9px;padding:1px 6px;border-radius:10px">3</span>
       </a>
+      <a href="#" onclick="showPanel('popup',this)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+        إدارة البوب آب
+      </a>
       <a href="#" onclick="showPanel('settings',this)">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 10-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 10-2.83-2.83l.06.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 112.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 112.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 110 4h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
         الإعدادات
@@ -261,7 +305,7 @@ body{font-family:'Tajawal',sans-serif;background:var(--dark);color:var(--text);d
         <div class="stat-card"><div class="stat-card-lbl">آخر تحديث</div><div class="stat-card-val" id="dash-time" style="font-size:20px">--</div><div class="stat-card-sub">تحديث كل ٥ دقائق</div></div>
       </div>
       <div style="border:1px solid rgba(168,139,93,.2);padding:22px;background:var(--dark2)">
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--gold);margin-bottom:14px">أسعار الذهب الحالية</h3>
+        <h3 style="font-family:'IBM Plex Sans Arabic',sans-serif;font-size:18px;color:var(--gold);margin-bottom:14px">أسعار الذهب الحالية</h3>
         <div id="dashGoldList" style="font-size:13px;color:var(--text2)">جاري التحميل...</div>
       </div>
     </div>
@@ -282,7 +326,7 @@ body{font-family:'Tajawal',sans-serif;background:var(--dark);color:var(--text);d
         <div class="saved-msg" id="goldSaved">✓ تم الحفظ بنجاح</div>
       </div>
       <div style="border:1px solid rgba(168,139,93,.2);padding:22px;background:var(--dark2)">
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--text2);margin-bottom:8px">السعر الحالي من API</h3>
+        <h3 style="font-family:'IBM Plex Sans Arabic',sans-serif;font-size:16px;color:var(--text2);margin-bottom:8px">السعر الحالي من API</h3>
         <div id="goldApiStatus" style="font-size:13px;color:var(--text2)">جاري التحميل...</div>
       </div>
     </div>
@@ -320,6 +364,32 @@ body{font-family:'Tajawal',sans-serif;background:var(--dark);color:var(--text);d
           <div class="inq-msg">مرحبا، هل يوجد توصيل لمحافظة الإسكندرية؟</div>
           <a href="https://wa.me/201270900008" target="_blank" class="inq-reply"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg> رد عبر واتساب</a>
         </div>
+      </div>
+    </div>
+
+
+    <!-- POPUP MANAGER -->
+    <div class="panel" id="p-popup">
+      <div class="soc-editor">
+        <h3>إعدادات البوب آب</h3>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:18px">
+          <label style="font-size:12px;color:var(--text2)">تفعيل البوب آب</label>
+          <input type="checkbox" id="popup-active" checked style="width:18px;height:18px;accent-color:var(--teal)">
+        </div>
+        <div class="se-item"><label>عنوان العرض الرئيسي</label><input type="text" id="popup-title" value="خصم ١٠٪ على جميع الأطقم الملكية"></div>
+        <div class="se-item"><label>الوصف</label><input type="text" id="popup-desc" value="احتفالاً بموسم الأعراس، نقدم خصماً حصرياً على الأطقم الملكية لفترة محدودة"></div>
+        <div class="se-item"><label>كود الخصم</label><input type="text" id="popup-code" value="EZZAT10"></div>
+        <div class="se-item"><label>رابط صورة البوب آب (URL)</label><input type="url" id="popup-img" placeholder="https://..."></div>
+        <div class="se-item"><label>رابط زر التسوق</label><input type="url" id="popup-link" value="collections.html"></div>
+        <div class="se-item"><label>نص زر التسوق</label><input type="text" id="popup-btn" value="تسوّق الآن"></div>
+        <div class="se-item"><label>مدة الظهور التلقائي (ثواني)</label><input type="number" id="popup-duration" value="15"></div>
+        <button class="save-btn gold" onclick="savePopupSettings()">حفظ وتطبيق</button>
+        <div class="saved-msg" id="popupSaved">✓ تم الحفظ — سيظهر على الموقع فور الزيارة التالية</div>
+      </div>
+      <div style="border:1px solid rgba(168,139,93,.2);padding:22px;background:var(--dark2);margin-top:16px">
+        <h3 style="font-family:'IBM Plex Sans Arabic',sans-serif;font-size:16px;color:var(--gold);margin-bottom:12px">معاينة البوب آب</h3>
+        <div style="font-size:13px;color:var(--text2);margin-bottom:14px">اضغط لمعاينة شكل البوب آب الحالي</div>
+        <button class="save-btn" onclick="previewPopup()">معاينة</button>
       </div>
     </div>
 
@@ -410,6 +480,27 @@ function saveSocial(){
   msg.style.display='block';
   setTimeout(()=>msg.style.display='none',2500);
 }
+
+function savePopupSettings(){
+  const settings = {
+    active: document.getElementById('popup-active').checked,
+    title: document.getElementById('popup-title').value,
+    desc: document.getElementById('popup-desc').value,
+    code: document.getElementById('popup-code').value,
+    img: document.getElementById('popup-img').value,
+    link: document.getElementById('popup-link').value,
+    btn: document.getElementById('popup-btn').value,
+    duration: document.getElementById('popup-duration').value,
+  };
+  localStorage.setItem('ezzat-popup', JSON.stringify(settings));
+  const msg = document.getElementById('popupSaved');
+  msg.style.display='block';
+  setTimeout(()=>msg.style.display='none', 3000);
+}
+function previewPopup(){
+  alert('البوب آب: ' + document.getElementById('popup-title').value + '\nكود الخصم: ' + document.getElementById('popup-code').value);
+}
+
 </script>
 </body>
 </html>
